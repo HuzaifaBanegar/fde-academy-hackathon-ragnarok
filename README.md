@@ -1,6 +1,6 @@
 # LaneSure Claims Assistant
 
-**Built at FDE Academy Hackathon RAGnarök** · FDE Academy Founding Summit, Goa · 18 to 19 December 2026 · Hiring partner: Algoleap
+**Built at FDE Academy Hackathon RAGnarök** · FDE Academy Founding Summit, Goa · 18 to 19 December 2026 
 
 Answers questions from LaneSure's customers, claims executives and claims managers out of its documents and claims database, names the clause behind each answer, and declines what it must.
 
