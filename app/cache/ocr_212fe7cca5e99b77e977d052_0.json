@@ -1,0 +1,9 @@
+{
+ "tesseract": "Revised Schedule A: depreciation on parts replaced\n\nPart group Rate\nRubber, nylon and plastic parts 35%\nTyres, tubes and batteries 50%\nFibreglass components 25%\nParts made of glass Nil\nMetal parts, not exceeding 6 months 0%\nMetal parts, 6 months to 1 year 5%\nMetal parts, 1 to 2 years 10%\nMetal parts, 2 to 3 years 15%\nMetal parts, 3 to 4 years 25%\nMetal parts, 4 to 5 years 35%\nMetal parts, 5 to 10 years 40%\nMetal parts, above 10 years 50%\n",
+ "confidence": 94.6,
+ "sure_share": 1.0,
+ "words": 85,
+ "model": "qwen/qwen3.8-27b",
+ "vision": "Revised Schedule A: depreciation on parts replaced\n\n| Part group | Rate |\n| :--- | :--- |\n| Rubber, nylon and plastic parts | 35% |\n| Tyres, tubes and batteries | 50% |\n| Fibreglass components | 25% |\n| Parts made of glass | Nil |\n| Metal parts, not exceeding 6 months | 0% |\n| Metal parts, 6 months to 1 year | 5% |\n| Metal parts, 1 to 2 years | 10% |\n| Metal parts, 2 to 3 years | 15% |\n| Metal parts, 3 to 4 years | 25% |\n| Metal parts, 4 to 5 years | 35% |\n| Metal parts, 5 to 10 years | 40% |\n| Metal parts, above 10 years | 50% |",
+ "figures_agree": true
+}

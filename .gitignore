@@ -12,3 +12,6 @@ venv/
 *.log
 .DS_Store
 answers.jsonl
+
+# Model answers are cached while running, but not shipped; OCR and speech results are
+app/cache/llm_*

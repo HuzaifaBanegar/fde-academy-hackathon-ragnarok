@@ -1,0 +1,8 @@
+{
+ "tesseract": "(Claums Department\nLaneSure General Insurance Limited Cima Pak\nj\nCircular LS(CL202633\nDate: 10 September 2026\nTo: Surveyors and claims executives\nSubject: Photo assessment limit raised\n4. With effec from 15 September 2026 and wari further notice, a collision claim may be assessed on photographs when the garage estimate is up to £75,000.\n2. Physical surveys continue for flood claims whatever the estimate.\n\nHead of Claims\n‘LaneSure General Insurance Lumuted\n\nFirion docunent crested fo he R/Gauatk hacathon. Lanaure General anrance hit a el company\n",
+ "confidence": 69.9,
+ "sure_share": 0.59,
+ "words": 83,
+ "model": "qwen/qwen3.8-27b",
+ "vision": "LaneSure General Insurance Limited\n\nClaims Department\nCorporate Office, Pune\n\nCircular LS/CL/2026/33\nDate: 10 September 2026\nTo: Surveyors and claims executives\nSubject: Photo assessment limit raised\n\n1. With effect from 15 September 2026 and until further notice, a collision claim may be assessed on photographs when the garage estimate is up to ₹75,000.\n2. Physical surveys continue for flood claims whatever the estimate.\n\nHead of Claims\nLaneSure General Insurance Limited\n\nFictional document created for the RAGstock hackathon. LaneSure General Insurance is not a real company."
+}

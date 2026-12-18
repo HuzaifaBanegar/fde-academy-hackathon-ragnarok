@@ -1,0 +1,8 @@
+{
+ "tesseract": "LaneSure Claims Chat\n\nRajesh Chatterjee - +91 eeeee 41692\n\n16/12/2026\n\nGood morning. My Nexon MH12NB7746 was hit\nfrom behind by a tempo last night at around\n11:40 pm near Baner, Pune. Rear bumper and\ntail lamp are damaged. My claim number is CL-\n\n26-0001886.\n8:05 AM\n\nSorry to hear that, Mr Chatterjee. We have your\n\nclaim. A surveyor will be assigned shortly.\n8:12 AM\n\nThe garage says the estimate is about 40,000.\nCan it be done on photos? | need the car back\n\nby Friday.\n8:14 AM\n\nThe desk will confirm the survey type after\n\nchecking the rules. We will update you today.\n8:20 AM\n",
+ "confidence": 94.6,
+ "sure_share": 0.99,
+ "words": 105,
+ "model": "qwen/qwen3.8-27b",
+ "vision": "LaneSure Claims Chat\nRajesh Chatterjee · +91 •••• 41692\n16/12/2026\nGood morning. My Nexon MH12NB7746 was hit\nfrom behind by a tempo last night at around\n11:40 pm near Baner, Pune. Rear bumper and\ntail lamp are damaged. My claim number is CL-\n26-0001886.\n8:05 AM\nSorry to hear that, Mr Chatterjee. We have your\nclaim. A surveyor will be assigned shortly.\n8:12 AM\nThe garage says the estimate is about 40,000.\nCan it be done on photos? I need the car back\nby Friday.\n8:14 AM\nThe desk will confirm the survey type after\nchecking the rules. We will update you today.\n8:20 AM"
+}

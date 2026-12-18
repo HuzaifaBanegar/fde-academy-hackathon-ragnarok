@@ -1,0 +1,30 @@
+{"q": "Policy started 3 August 2026. By when should I inform you after a crash?", "file": "Private_Car_v3", "clause": "clause F1", "kind": "text"}
+{"q": "Do you pay for coolant and clips if I never bought the consumables cover?", "file": "Private_Car_v", "clause": "clause C4", "kind": "text"}
+{"q": "Is my own excess taken off after the compulsory one?", "file": "Private_Car_v", "clause": "clause C6", "kind": "text"}
+{"q": "Engine seized because I drove through a flooded road. Is that excluded?", "file": "Private_Car_v", "clause": "clause E4", "kind": "text"}
+{"q": "Can I get a cashless repair at a garage that isn't in your network?", "file": "Private_Car_v", "clause": "clause F4", "kind": "text"}
+{"q": "What papers do I need to submit with a claim?", "file": "Private_Car_v", "clause": "clause F6", "kind": "text"}
+{"q": "What discount do I get after three claim-free years?", "file": "Private_Car_v", "clause": "Schedule C", "kind": "text"}
+{"q": "How much depreciation on a bonnet when the car is 30 months old?", "file": "Private_Car_v", "clause": "Schedule A", "kind": "text"}
+{"q": "What is the most LaneSure ever pays for damage to my car?", "file": "Private_Car_v", "clause": "clause B1", "kind": "text"}
+{"q": "Is a windshield depreciated?", "file": "Private_Car_v", "clause": "Schedule A", "kind": "text"}
+{"q": "Third claim this year with nil dep cover, will depreciation be cut?", "file": "Addon_Covers", "clause": "clause N3", "kind": "text"}
+{"q": "Does Pune count as a metro for towing?", "file": "Motor_Claims_Manual", "clause": "section 1.14", "kind": "text"}
+{"q": "What is the recovery truck reimbursement after an accident in Goa?", "file": "Motor_Claims_Manual", "clause": "endorsement E-07", "kind": "link"}
+{"q": "Who keeps the salvage when a car is a total loss?", "file": "Motor_Claims_Manual", "clause": "section 15.1", "kind": "text"}
+{"q": "A fax on the claim file is unreadable. What should the desk do?", "file": "Motor_Claims_Manual", "clause": "section 2.8", "kind": "text"}
+{"q": "Does a Gurugram office memo bind the Pune desk?", "file": "Motor_Claims_Manual", "clause": "section 2.6", "kind": "text"}
+{"q": "How long are helpline recordings kept?", "file": "Motor_Claims_Manual", "clause": "section 1.13", "kind": "text"}
+{"q": "What counts as a night-time loss?", "file": "Motor_Claims_Manual", "clause": "section 1.16", "kind": "text"}
+{"q": "Who sees SIU summaries?", "file": "Motor_Claims_Manual", "clause": "section 10.3", "kind": "text"}
+{"q": "Is KYC needed for big payouts?", "file": "LS-CL-2025-04", "clause": "paragraph 1", "kind": "text"}
+{"q": "Is a printed discharge voucher still required?", "file": "LS-CL-2026-05", "clause": "paragraph 1", "kind": "text"}
+{"q": "How is a claim treated if it was emailed while the system was down on 3 December?", "file": "LS-CL-2026-42", "clause": "paragraph 1", "kind": "text"}
+{"q": "Heavy rain damage in Pune on 24 November 2026: how many days are allowed to report it?", "file": "LS-CL-2026-41", "clause": "paragraph 2", "kind": "scan"}
+{"q": "Can a flood claim in Kolhapur for Rs 1,20,000 be approved by an executive?", "file": "LS-CL-2026-44", "clause": "paragraph 2", "kind": "scan"}
+{"q": "What must be checked before a caller is told about a claim?", "file": "04_Claims_Desk_SOP", "clause": "section 2", "kind": "word"}
+{"q": "Should I compare our premium with another insurer for the customer?", "file": "04_Claims_Desk_SOP", "clause": "section 8", "kind": "word"}
+{"q": "What plastic rate will apply to a policy starting 15 January 2027?", "file": "Rate_Card_Addendum", "clause": "Revised Schedule A", "kind": "image"}
+{"q": "What do we allow for wheel alignment labour in a tier 2 city?", "file": "Labour_Rate_Card", "clause": "sheet Rates_2026", "kind": "spreadsheet"}
+{"q": "How soon is a complaint acknowledged?", "file": "Grievance_Redressal", "clause": "clause R2", "kind": "text"}
+{"q": "Meri gaadi ka tyre kharab hua, nil dep hai, kitna paisa katega?", "file": "Addon_Covers", "clause": "clause N2", "kind": "text"}

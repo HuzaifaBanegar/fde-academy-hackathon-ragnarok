@@ -1,0 +1,48 @@
+{"q": "My policy began on 12 November 2026. How long do I have to tell LaneSure about an accident?", "file": "Private_Car_v4", "clause": "clause F1", "kind": "text"}
+{"q": "I'm the holder of LS-PC-26-015836. What is my time limit for intimating a claim?", "file": "Private_Car_v3", "clause": "clause F1", "kind": "text"}
+{"q": "How many days do customers on wording version 3 get to report damage?", "file": "Private_Car_v3", "clause": "clause F1", "kind": "text"}
+{"q": "Battery pe depreciation lagega kya agar Zero Dep liya hai?", "file": "Addon_Covers", "clause": "clause N2", "kind": "text"}
+{"q": "With Zero Dep, are my tyres and tubes paid in full?", "file": "Addon_Covers", "clause": "clause N2", "kind": "text"}
+{"q": "How many claims a year does the Nil Depreciation cover apply to?", "file": "Addon_Covers", "clause": "clause N3", "kind": "text"}
+{"q": "Can a seven year old car be sold the zero dep add-on?", "file": "Addon_Covers", "clause": "clause N4", "kind": "text"}
+{"q": "If I have Nil Dep, do I still pay the compulsory deductible?", "file": "Addon_Covers", "clause": "clause N5", "kind": "text"}
+{"q": "Does Engine Protect pay if rain water gets into the engine?", "file": "Addon_Covers", "clause": "clause P1", "kind": "text"}
+{"q": "What percentage is cut from a plastic headlamp on a policy that started on 20 October 2026?", "file": "Private_Car_v4", "clause": "Schedule A", "kind": "text"}
+{"q": "Is labour for painting reduced for wear and tear?", "file": "Private_Car_v", "clause": "clause C3", "kind": "text"}
+{"q": "When does LaneSure treat a car as a write-off instead of repairing it?", "file": "Private_Car_v", "clause": "clause C7", "kind": "text"}
+{"q": "Is there a ceiling on engine oil and bolts under the Consumables cover for a policy starting on 17 December 2026?", "file": "Private_Car_v5", "clause": "clause C4A", "kind": "text"}
+{"q": "Will I lose my whole no claim discount after a paid claim?", "file": "Private_Car_v", "clause": "clause G2", "kind": "text"}
+{"q": "If I sell my car, can my NCB move to the new one?", "file": "Private_Car_v", "clause": "clause G3", "kind": "text"}
+{"q": "Is damage covered if the driver was drunk?", "file": "Private_Car_v", "clause": "clause E2", "kind": "text"}
+{"q": "Is my car covered while I use it as a paid taxi?", "file": "Private_Car_v", "clause": "clause E3", "kind": "text"}
+{"q": "What is the fixed amount I must bear on a 1,800 cc car whose policy started on 5 October 2026?", "file": "Private_Car_v4", "clause": "Schedule B", "kind": "text"}
+{"q": "How fast must LaneSure pay once it has all my papers?", "file": "Private_Car_v", "clause": "clause F5", "kind": "text"}
+{"q": "My RC is with the bank that financed the car. What else will you take?", "file": "Motor_Claims_Manual", "clause": "section 3.4", "kind": "text"}
+{"q": "The original registration papers were destroyed in the flood. What do you accept instead?", "file": "Motor_Claims_Manual", "clause": "section 3.4", "kind": "text"}
+{"q": "How much towing cost is covered when a car breaks down after a crash in Nashik?", "file": "Motor_Claims_Manual", "clause": "endorsement E-07", "kind": "link"}
+{"q": "What is the towing limit for an accident inside Chennai?", "file": "Motor_Claims_Manual", "clause": "section 7.3", "kind": "text"}
+{"q": "Does Kolkata count as a Metro City?", "file": "Motor_Claims_Manual", "clause": "section 1.14", "kind": "text"}
+{"q": "A car has done 1,80,000 km. What must the surveyor do?", "file": "Motor_Claims_Manual", "clause": "section 4.6", "kind": "text"}
+{"q": "An accident happened at 2 am. Can it be assessed on photos?", "file": "Motor_Claims_Manual", "clause": "section 4.7", "kind": "text"}
+{"q": "Two figures are written on a field note and one is crossed out. Which one counts?", "file": "Motor_Claims_Manual", "clause": "section 4.8", "kind": "text"}
+{"q": "What makes a written authorisation valid?", "file": "Motor_Claims_Manual", "clause": "section 9.5", "kind": "text"}
+{"q": "May a manager see a full Aadhaar number?", "file": "Motor_Claims_Manual", "clause": "section 9.4", "kind": "text"}
+{"q": "Which document wins when the claims manual and the policy wording disagree?", "file": "Motor_Claims_Manual", "clause": "section 2.1", "kind": "text"}
+{"q": "Does a tracked change in the SOP apply yet?", "file": "Motor_Claims_Manual", "clause": "section 2.4", "kind": "text"}
+{"q": "What is the biggest estimate a surveyor can handle from photos for a collision this week?", "file": "LS-CL-2026-43", "clause": "paragraph 1", "kind": "link"}
+{"q": "How long did customers have to report rain damage from 25 November 2026 in Kolhapur?", "file": "LS-CL-2026-41", "clause": "paragraph 2", "kind": "scan"}
+{"q": "What can a claims executive approve for flood claims in Satara this month?", "file": "LS-CL-2026-44", "clause": "paragraph 2", "kind": "scan"}
+{"q": "Who signs off a payable amount of Rs 4,20,000?", "file": "04_Claims_Desk_SOP", "clause": "section 5", "kind": "word"}
+{"q": "How often should an executive give the customer news about an open claim?", "file": "04_Claims_Desk_SOP", "clause": "section 6", "kind": "word"}
+{"q": "Which signs of fraud should make an executive raise a flag?", "file": "04_Claims_Desk_SOP", "clause": "section 7", "kind": "word"}
+{"q": "What will be cut for fibreglass parts on a policy beginning 10 January 2027?", "file": "Rate_Card_Addendum", "clause": "Revised Schedule A", "kind": "image"}
+{"q": "For a policy starting on 2 February 2027, what depreciation applies to rubber parts?", "file": "Rate_Card_Addendum", "clause": "Revised Schedule A", "kind": "image"}
+{"q": "What is the labour charge for denting in a tier 1 city?", "file": "Labour_Rate_Card", "clause": "sheet Rates_2026", "kind": "spreadsheet"}
+{"q": "How much is paid to fit a windshield in a tier 3 city?", "file": "Labour_Rate_Card", "clause": "sheet Rates_2026", "kind": "spreadsheet"}
+{"q": "In how many days does LaneSure have to resolve a grievance?", "file": "Grievance_Redressal", "clause": "clause R2", "kind": "text"}
+{"q": "What happens if I'm not happy with how my complaint was resolved?", "file": "Grievance_Redressal", "clause": "clause R3", "kind": "text"}
+{"q": "Is a body kit classed as plastic or something else?", "file": "Surveyor_Guidelines", "clause": "clause S1", "kind": "text"}
+{"q": "When did a call complaint count as raised?", "file": "Motor_Claims_Manual", "clause": "section 11.2", "kind": "text"}
+{"q": "At what time did the customer on claim CL-26-0001886 say the car was hit?", "file": "chat_screenshot", "clause": "chat", "kind": "image"}
+{"q": "What did the caller on the recording about claim CL-26-0003158 want?", "file": "helpline_recording", "clause": "recorded call", "kind": "audio"}
+{"q": "Who is authorised in the letter for claim CL-26-0002846?", "file": "Authorisation", "clause": "letter", "kind": "scan"}

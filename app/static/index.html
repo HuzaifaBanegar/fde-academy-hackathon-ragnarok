@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaneSure claims assistant</title>
+<style>
+:root{--bg:#f4f6f5;--card:#fff;--ink:#15211d;--soft:#5a6a64;--line:#d7dfdb;--brand:#0b6b57;--warn:#9a3b12;--warnbg:#fdf1ea}
+@media(prefers-color-scheme:dark){:root{--bg:#101614;--card:#19211e;--ink:#e8efec;--soft:#9db0a8;--line:#2d3a35;--brand:#4cc3a5;--warn:#f0a27c;--warnbg:#2b1d16}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 system-ui,sans-serif;display:flex;flex-direction:column;height:100dvh}
+header,main,form{width:100%;max-width:820px;margin:0 auto;padding:14px 18px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+h1{font-size:19px;margin:0}
+label{font-size:14px;color:var(--soft)}
+select,input,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px}
+main{flex:1;overflow:auto}
+.q{font-weight:600;margin:22px 0 8px}
+.a{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;overflow-wrap:anywhere}
+.a.no{background:var(--warnbg);border-color:var(--warn)}
+.v{font-size:24px;font-weight:650;margin-bottom:4px}
+.s{margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line);list-style:none;font-size:15px;color:var(--soft)}
+.s b{color:var(--ink);font-weight:600}
+form{display:flex;gap:8px;border-top:1px solid var(--line)}
+#text{flex:1;min-width:0}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+#go{background:var(--brand);border-color:var(--brand);color:var(--bg);font-weight:600}
+#mic[aria-pressed=true]{background:var(--warn);border-color:var(--warn);color:var(--bg)}
+#note{color:var(--soft)}
+</style>
+</head>
+<body>
+<header>
+  <h1>LaneSure claims assistant</h1>
+  <label>Signed in as
+    <select id="who">
+      <option value="ST-003|claims_executive">Claims executive, ST-003</option>
+      <option value="ST-031|claims_manager">Claims manager, ST-031</option>
+      <option value="CU-12225|customer">Customer, CU-12225</option>
+      <option value="CU-10625|customer">Customer, CU-10625</option>
+      <option value="CU-10006|customer">Customer, CU-10006</option>
+    </select>
+  </label>
+</header>
+<main id="log" aria-live="polite"><p id="note">Type a question, or press Speak and ask it out loud. Spoken questions are answered out loud, with the source shown here.</p></main>
+<form id="f">
+  <button type="button" id="mic" aria-pressed="false">Speak</button>
+  <input id="text" aria-label="Your question" placeholder="Ask about a claim, a policy or a rule" autocomplete="off">
+  <button id="go">Ask</button>
+</form>
+<script>
+const $ = i => document.getElementById(i);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+let conv = crypto.randomUUID(), rec = null;
+$("who").onchange = () => { conv = crypto.randomUUID(); $("log").replaceChildren(el("p", "", "New conversation.")); };
+
+function speak(text) {
+  if (!window.speechSynthesis) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text.replace(/₹\s?([\d,]+)/g, (_, n) => n.replace(/,/g, "") + " rupees").replace(/CL-26-0*/g, "claim ending ").replace(/claim claim/gi, "claim"));
+  u.lang = "en-IN";
+  u.voice = speechSynthesis.getVoices().find(v => v.lang === "en-IN") || null;
+  speechSynthesis.speak(u);
+}
+
+async function ask(question, aloud) {
+  const [id, role] = $("who").value.split("|");
+  const log = $("log");
+  log.append(el("div", "q", question));
+  const box = el("div", "a", "Looking it up…");
+  log.append(box); box.scrollIntoView({block: "end"});
+  try {
+    const r = await fetch("/ask", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({question, user: {id, role}, conversation_id: conv})});
+    if (!r.ok) throw new Error("The assistant returned error " + r.status);
+    const d = await r.json();
+    box.replaceChildren();
+    box.classList.toggle("no", d.refused);
+    if (d.value != null && d.value !== "not_found") box.append(el("div", "v", typeof d.value === "number" ? d.value.toLocaleString("en-IN") : d.value));
+    box.append(el("div", "", d.answer));
+    if (d.sources.length) {
+      const ul = el("ul", "s");
+      d.sources.forEach((s, i) => { const li = el("li"); li.append(i ? "" : "Source: ", el(i ? "span" : "b", "", s)); ul.append(li); });
+      box.append(ul);
+    }
+    if (aloud) speak(d.answer);
+  } catch (e) { box.textContent = e.message + ". Please try again."; }
+  box.scrollIntoView({block: "end"});
+}
+
+$("f").onsubmit = e => { e.preventDefault(); const q = $("text").value.trim(); if (q) { $("text").value = ""; ask(q, false); } };
+
+$("mic").onclick = async () => {
+  const b = $("mic");
+  if (rec) { rec.stop(); return; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({audio: true}); }
+  catch { $("log").append(el("p", "", "The microphone is blocked. Allow it in your browser, or type your question.")); return; }
+  const parts = [];
+  rec = new MediaRecorder(stream);
+  rec.ondataavailable = e => parts.push(e.data);
+  rec.onstop = async () => {
+    stream.getTracks().forEach(t => t.stop());
+    const type = rec.mimeType; rec = null;
+    b.setAttribute("aria-pressed", "false"); b.textContent = "Writing…"; b.disabled = true;
+    const form = new FormData();
+    form.append("audio", new Blob(parts, {type}), "voice." + (type.includes("mp4") ? "mp4" : "webm"));
+    try {
+      const r = await fetch("/stt", {method: "POST", body: form});
+      if (!r.ok) throw 0;
+      ask((await r.json()).text, true);
+    } catch { $("log").append(el("p", "", "I couldn't make out the recording. Please try again, or type your question.")); }
+    b.textContent = "Speak"; b.disabled = false;
+  };
+  rec.start(); b.setAttribute("aria-pressed", "true"); b.textContent = "Stop";
+};
+</script>
+</body>
+</html>
