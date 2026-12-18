@@ -15,5 +15,5 @@ DOCS = os.path.join(DATA_DIR, "documents")
 DB_PATH = os.path.join(DATA_DIR, "database", "lanesure_claims.db")
 CACHE = os.environ.get("CACHE_DIR", os.path.join(APP, "cache"))
 TODAY = date.fromisoformat(os.environ.get("SCENARIO_DATE", "2026-12-18"))  # hackathon/DATA.md
-for _k in [k for k in os.environ if k.endswith("_API_KEY")]:
-    os.environ[_k] = os.environ[_k].strip().strip("\"'")  # a stray space in a host's settings page breaks every call
+for _k in [k for k in os.environ if k.endswith("_API_KEY") or k in ("LLM_CHAIN", "SIU_PDF_PASSWORD")]:
+    os.environ[_k] = os.environ[_k].strip().strip("\"'").strip()  # hosts pass quotes and stray spaces through as they are

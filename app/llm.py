@@ -7,7 +7,7 @@ from config import CACHE
 
 GROQ = "https://api.groq.com/openai/v1"
 OPENROUTER = "https://openrouter.ai/api/v1"
-MODELS = [m.split("|") for m in os.environ.get("LLM_CHAIN", "").split(",") if m.count("|") == 2]
+MODELS = [[x.strip() for x in m.split("|")] for m in os.environ.get("LLM_CHAIN", "").split(",") if m.count("|") == 2]
 if os.environ.get("GROQ_API_KEY"):  # each Groq model has its own daily quota, so a longer chain means more free answers
     have = {m[1] for m in MODELS}
     MODELS = [[GROQ, "openai/gpt-oss-120b", "GROQ_API_KEY"]] * ("openai/gpt-oss-120b" not in have) + MODELS + [[GROQ, "qwen/qwen3.8-27b", "GROQ_API_KEY"]]

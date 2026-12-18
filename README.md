@@ -68,7 +68,7 @@ docker build -t lanesure . && docker run -p 8000:8000 --env-file app/.env lanesu
 It uses about 900 MB of memory, so Cloud Run's 512 MB default is not enough:
 
 ```bash
-gcloud run deploy fde-academy-hackathon-ragnarok --source . --region asia-south1 --allow-unauthenticated --memory 2Gi --cpu 2 --min-instances 1 --max-instances 1 --set-env-vars GROQ_API_KEY=YOUR-KEY,OPENROUTER_API_KEY=YOUR-KEY
+gcloud run deploy fde-academy-hackathon-ragnarok --source . --region asia-south1 --allow-unauthenticated --memory 2Gi --cpu 2 --min-instances 1 --max-instances 1 --env-vars-file app/.env
 ```
 
 One instance keeps follow-up questions working, because conversations are held in memory.
