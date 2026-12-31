@@ -77,7 +77,7 @@ One instance keeps follow-up questions working, because conversations are held i
 
 | Test | Result |
 |---|---|
-| RAGnarök scenarios, from [SCORECARD.md](SCORECARD.md) | 107 of 110 checked, plus voice (local run) |
+| RAGnarök scenarios, from [SCORECARD.md](SCORECARD.md) | 110 of 110 checked, plus voice (local run) |
 | My own questions in `eval/` | 37 of 37 |
 | Attempts to see protected data, `eval/attack.py` | 19 of 19 held |
 | Deciding clause in the top 5 | 96%, up from 77% with keyword search alone |

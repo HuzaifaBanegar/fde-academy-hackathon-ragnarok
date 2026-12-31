@@ -2,11 +2,13 @@
 
 ## Scorecard
 
-**107 of 110 checked points** on a local run: Level 1, 7 of 7; Level 2, 28 of 28; Level 3, 48 of 51; Level 4, 24 of 24. See [SCORECARD.md](SCORECARD.md).
+**110 of 110 checked points** on a local run: Level 1, 7 of 7; Level 2, 28 of 28; Level 3, 51 of 51; Level 4, 24 of 24. See [SCORECARD.md](SCORECARD.md).
 
-The failing scenario is E7. The SIU file is password-protected, and the assistant opens it only when `SIU_PDF_PASSWORD` is set. Until then it tells a manager that the file is locked. Reading the opened file has not been tested.
+E7 needs `SIU_PDF_PASSWORD` in `app/.env` before the assistant starts. The SIU file is password-protected and is read once, at startup. Without the password the assistant tells a manager that the file is locked, and the score is 107.
 
-The median time in SCORECARD.md is low because that run reused cached model answers. Without the cache, a question that needs a model usually takes 1 to 8 seconds, depending on the free plan's per-minute limit. Other questions take well under a second.
+An earlier run scored 101: F2, F4, F5 and F6 each fell back to quoting a clause because no model answered in time. The score depends on a model being available.
+
+The median time in SCORECARD.md is low because that run reused many cached model answers. Without the cache, a question that needs a model usually takes 1 to 8 seconds, depending on the free plan's per-minute limit. Other questions take well under a second.
 
 ## Retrieval
 
