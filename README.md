@@ -1,14 +1,14 @@
 # LaneSure Claims Assistant
 
-**Built at FDE Academy Hackathon RAGnarök** · FDE Academy Founding Summit, Goa · 18 to 19 December 2026 · Hiring partner: Algoleap
+**Built at FDE Academy Hackathon RAGnarök** · FDE Academy Founding Summit, Goa · 18 to 19 December 2026 
 
 Answers questions from LaneSure's customers, claims executives and claims managers out of its documents and claims database, names the clause behind each answer, and declines what it must.
 
 | | |
 |---|---|
-| Live assistant | [https://YOUR-URL/ask, and https://YOUR-URL/docs to try it] |
+| Live assistant | https://fde-academy-hackathon-ragnarok-1034928018583.asia-south1.run.app/ |
 | Video walkthrough | [link, 8 to 10 minutes, see hackathon/VIDEO.md] |
-| Team | [name and GitHub handle for each person] |
+| Team | Huzaifa Banegar - Solo |
 
 ## What it does
 
@@ -89,7 +89,7 @@ The details are in [EVALUATION.md](EVALUATION.md), the product brief in [PRD.md]
 - **Models:** gpt-oss-120b and gpt-oss-20b, Qwen 3.8 27B (text and vision) and Whisper large v3 on Groq's free plan; Gemma 4 on OpenRouter as a fallback. bge-small-en-v1.5 and ms-marco-MiniLM-L-6-v2 run inside the app.
 - **Libraries:** FastAPI, PyMuPDF, Tesseract, openpyxl, rank-bm25, ONNX Runtime, sqlglot.
 - **AI coding tool:** Claude Code.
-- **Cloud:** [where you deployed]
+- **Cloud:** https://fde-academy-hackathon-ragnarok-1034928018583.asia-south1.run.app/
 
 ---
 
